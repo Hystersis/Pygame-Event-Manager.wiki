@@ -18,6 +18,9 @@
 ## Usage:
 Use this program as a wrapper to all for more concurrent use of PyGame events and it allows for multiple events of the same type to be polled from different parts of the code.
 
+## Imports:
+Pygame is needed obviously and typing allows for type hints in IDEs and code editors - so you can see what types of variables should be passed in.
+
 ## Functions:
 
 ### `__init__` (Initialization):
@@ -39,7 +42,7 @@ name_of_var.config('down', pygame.K_s)
 ```
 
 ### listen (Event and function assigning)
-This allows for python function to be assigned to events, even keyboard events with specific keys! Arguments can be passed into these functions, e.g.
+This allows for the python function to be assigned to events, even keyboard events with specific keys! Arguments can be passed into these functions, e.g.
 
 **Keyboard event with key**
 ```python
@@ -58,7 +61,7 @@ name_of_var.listen(pygame.QUIT, my_quit_func, None, x, y, z, a=b, c=d)
 **_Important_ `None` _must be put in place of the usual keyboard key if args and kwargs are used._**
 
 #### Errors that can arise:
-If a keypharse is passed in that is never defined using `name_of_var.config()` and error will be raised looking like this:
+If a keyphrase is passed in that is never defined using `name_of_var.config()` an error will be raised looking like this:
 ```python
 Traceback (most recent call last):
   File "c:\path_to_file\name_of_file.py", line 1, in <module>
